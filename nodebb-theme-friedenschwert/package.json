@@ -1,0 +1,21 @@
+{
+    "name": "nodebb-theme-friedenschwert",
+    "version": "1.0.0",
+    "description": "暖灰字符风格论坛主题 - 磁力光标、粒子爆炸、视差滚动",
+    "main": "lib/theme.js",
+    "keywords": ["nodebb", "theme", "friedenschwert", "warm-gray"],
+    "author": "Friedenschwert",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/friedenschwert/nodebb-theme-friedenschwert"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "eslint": "8.x",
+        "eslint-config-nodebb": "0.1.1"
+    },
+    "nbbpm": {
+        "compatibility": "^4.0.0"
+    }
+}

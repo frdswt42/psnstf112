@@ -1,0 +1,10 @@
+{
+    "id": "nodebb-theme-friedenschwert",
+    "name": "Friedenschwert",
+    "description": "暖灰字符风格论坛主题 - 磁力光标、粒子爆炸、视差滚动、打字机效果",
+    "url": "https://friedenschwert.live",
+    "baseTheme": "nodebb-theme-harmony",
+    "version": "1.0.0",
+    "author": "Friedenschwert",
+    "license": "MIT"
+}

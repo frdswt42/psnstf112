@@ -1,0 +1,288 @@
+// Friedenschwert Color Scheme - Warm Grays
+$white:    #f6f3ec !default;      // warm off-white
+$gray-100: #eae6dd !default;
+$gray-200: #ede9e0 !default;      // surface
+$gray-300: #ccc8bf !default;
+$gray-400: #b0ada6 !default;
+$gray-500: #7a7670 !default;      // mid tone
+$gray-600: #6b6860 !default;
+$gray-700: #2e2b24 !default;      // ink color
+$gray-800: #3d3830 !default;      // accent (warm dark)
+$gray-900: #1a1814 !default;
+$black:    #0a0a0a !default;
+
+// Semantic colors
+$blue:    #2c6e8a !default;
+$red:     #c8501a !default;
+$yellow:  #ffb800 !default;
+$green:   #4a7c59 !default;
+$cyan:    #00f5ff !default;
+
+$primary:       #3d3830 !default;
+$secondary:     $gray-600 !default;
+$success:       $green !default;
+$info:          #2c6e8a !default;
+$warning:       $yellow !default;
+$danger:        $red !default;
+$light:         $gray-100 !default;
+$dark:          $gray-900 !default;
+
+$body-color: $gray-700 !default;
+$body-bg: #f6f3ec !default;
+$body-tertiary-bg: $gray-100 !default;
+$text-muted: $gray-600 !default;
+$border-color: $gray-300 !default;
+$link-color: $gray-800 !default;
+
+// Custom CSS variables for Friedenschwert theme
+:root {
+  --bg:      #f6f3ec;
+  --surface: #ede9e0;
+  --ink:     #2e2b24;
+  --mid:     #7a7670;
+  --dim:     #ccc8bf;
+  --accent:  #3d3830;
+  --serif:   'EB Garamond', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --mono:    'Courier Prime', 'Courier New', Consolas, monospace;
+  --frak:    'TannenbergContour', Georgia, serif;
+}
+
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+/* Base typography */
+body {
+  font-family: var(--serif) !important;
+  background-color: var(--bg) !important;
+  color: var(--ink) !important;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--serif) !important;
+  color: var(--ink) !important;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: var(--accent) !important;
+  border-bottom: 1px solid var(--dim) !important;
+}
+
+.navbar-brand {
+  font-family: var(--frak) !important;
+  font-size: 1.8rem !important;
+  color: var(--bg) !important;
+}
+
+.navbar-nav .nav-link {
+  color: var(--dim) !important;
+  font-family: var(--mono) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.1em;
+  transition: color 0.15s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--bg) !important;
+}
+
+/* Topic list styling */
+.topic-row,
+.category-row {
+  background: var(--bg) !important;
+  border: 1px solid var(--dim) !important;
+  margin-bottom: 0.75rem;
+  padding: 1rem;
+  border-radius: 0;
+  transition: transform 0.2s, background 0.15s;
+}
+
+.topic-row:hover,
+.category-row:hover {
+  background: var(--faint) !important;
+  transform: translateX(4px);
+  border-color: var(--accent) !important;
+}
+
+/* Posts */
+.post-content {
+  font-family: var(--serif) !important;
+  font-size: 1rem !important;
+  line-height: 1.8;
+}
+
+/* Code blocks */
+.code-block,
+pre {
+  background-color: var(--accent) !important;
+  color: var(--dim) !important;
+  border: none !important;
+  font-family: var(--mono) !important;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 0;
+  font-family: var(--mono) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.08em;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+}
+
+.btn-primary {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: var(--bg) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--ink) !important;
+  border-color: var(--ink) !important;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: var(--bg) !important;
+  border-color: var(--dim) !important;
+  color: var(--ink) !important;
+}
+
+.btn-secondary:hover {
+  background-color: var(--faint) !important;
+  border-color: var(--mid) !important;
+}
+
+/* Forms */
+input,
+textarea,
+select {
+  background-color: var(--bg) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--dim) !important;
+  border-radius: 0;
+  font-family: var(--serif) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent) !important;
+  background-color: var(--bg) !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+}
+
+/* Footer */
+footer {
+  background-color: var(--accent) !important;
+  color: var(--mid) !important;
+  border-top: 1px solid var(--dim) !important;
+  padding: 1rem;
+}
+
+footer a,
+footer a:visited {
+  color: var(--dim) !important;
+}
+
+footer a:hover {
+  color: var(--bg) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--dim);
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--mid);
+}
+
+/* Animations */
+@keyframes frs-fadein {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes frs-scanin {
+  from { clip-path: inset(0 100% 0 0); }
+  to   { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes frs-ripple {
+  from { transform: scale(0); opacity: 1; }
+  to   { transform: scale(1); opacity: 0; }
+}
+
+@keyframes frs-echo {
+  from { opacity: 0.5; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-10px); }
+}
+
+@keyframes frs-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes frs-ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* Scroll reveal classes */
+.frs-hidden {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.frs-visible {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Links underline animation */
+a:not(.btn) {
+  position: relative;
+}
+
+a:not(.btn)::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  height: 1px;
+  width: 0;
+  background: var(--ink);
+  transition: width 0.22s ease;
+  transform-origin: left;
+}
+
+a:not(.btn):hover::after {
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.4rem !important;
+  }
+  
+  body {
+    font-size: 0.95rem !important;
+  }
+}

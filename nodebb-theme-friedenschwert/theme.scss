@@ -1,0 +1,7 @@
+// Friedenschwert Theme SCSS Entry Point
+// This imports Harmony base and applies our overrides
+
+$font-path: "./plugins/nodebb-theme-friedenschwert";
+
+@import "../nodebb-theme-harmony/theme";
+@import "overrides";
